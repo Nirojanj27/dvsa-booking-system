@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DVSA Smart Booking System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>DVSA Smart Booking System</h1>
+      <p>
+        Reducing the backlog of practical driving test slots through automation
+        and real-time updates.
+      </p>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Book a Driving Test</h2>
+        <form id="bookingForm">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" required />
+
+          <label for="centre">Test Centre</label>
+          <select id="centre" required>
+            <option value="">Select a centre</option>
+            <option value="Kingston">Kingston</option>
+            <option value="Croydon">Croydon</option>
+            <option value="Mitcham">Mitcham</option>
+            <option value="Hendon">Hendon</option>
+          </select>
+
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" required />
+
+          <button type="submit">Check Availability</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Availability Result</h2>
+        <div id="result">
+          <p>No booking checked yet.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
